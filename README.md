@@ -34,17 +34,17 @@ Tiga skema pelatihan dengan kombinasi algoritma, ekstraksi fitur, dan split data
 
 | Skema | Algoritma | Ekstraksi Fitur | Split Data |
 |---|---|---|---|
-| 1 | LSTM (Deep Learning) | Word Embedding | 80/20 |
-| 2 | SVM (LinearSVC) | TF-IDF Bigram | 70/30 |
-| 3 | DNN (Deep Learning) | Bag of Words (BoW) | 80/20 |
+| 1 | SVM (LinearSVC) | TF-IDF Unigram | 80/20 |
+| 2 | LSTM (Deep Learning) | Word Embedding | 80/20 |
+| 3 | DNN (Deep Learning) | Bag of Words (BoW) | 70/30 |
 
 ## Hasil Akurasi
 
 | Skema | Train Accuracy | Test Accuracy |
 |---|---|---|
-| Skema 1 — LSTM | ~99% | ~94% |
-| Skema 2 — SVM  | ~96% | ~85% |
-| Skema 3 — DNN  | ~99% | ~93% |
+| Skema 1 — SVM  | 97.3% | 93.5% |
+| Skema 2 — LSTM | 99.5% | 98.6% |
+| Skema 3 — DNN  | 99.7% | 98.1% |
 
 ## Cara Menjalankan
 
@@ -78,7 +78,7 @@ Tiga skema pelatihan dengan kombinasi algoritma, ekstraksi fitur, dan split data
 |---|---|
 | `scraping_dana.ipynb` | Kode scraping ulasan DANA dari Play Store |
 | `sentiment_analysis_dana.ipynb` | Notebook pelatihan model + inference |
-| `dataset_dana.csv` | Dataset hasil scraping (±10.000 ulasan) |
+| `dataset_dana.csv` | Dataset hasil scraping (±120.000 ulasan) |
 | `requirements.txt` | Daftar library yang digunakan |
 | `README.md` | Dokumentasi proyek |
 
